@@ -5,6 +5,11 @@ import cama from "./assets/cama.png";
 import hueso from "./assets/hueso.png";
 import snack from "./assets/snack.png";
 import perropeq from "./assets/perropeq.png";
+import gato from "./assets/gato.png";
+import piedra from "./assets/piedra.png";
+import rascador from "./assets/rascador.png";
+import pate from "./assets/pate.png";
+import plumas from "./assets/plumas.png";
 import pipeta from "./assets/pipeta.png";
 import collar from "./assets/collar.png";
 import spray from "./assets/spray.png";
@@ -112,7 +117,7 @@ export const PRODUCTS: Product[] = [
     name: "Alimento Gatos Control Peso",
     category: Category.GATOS,
     price: 22000,
-    image: "https://picsum.photos/seed/g1/400/400",
+    image: gato,
     description:
       "Fórmula reducida en calorías para gatos castrados o con sobrepeso.",
     variantLabel: "Kilos",
@@ -127,7 +132,7 @@ export const PRODUCTS: Product[] = [
     name: "Piedras Sanitarias Aglutinantes",
     category: Category.GATOS,
     price: 4500,
-    image: "https://picsum.photos/seed/g2/400/400",
+    image: piedra,
     description: "Alta absorción y control de olores. Bolsa de 4kg.",
     featured: false,
   },
@@ -136,7 +141,7 @@ export const PRODUCTS: Product[] = [
     name: "Rascador Torre 2 Pisos",
     category: Category.GATOS,
     price: 35000,
-    image: "https://picsum.photos/seed/g3/400/400",
+    image: rascador,
     description: "Diversión y descanso. Incluye pompón y soga sisal.",
     featured: true,
     isNew: true,
@@ -146,7 +151,7 @@ export const PRODUCTS: Product[] = [
     name: "Paté Selección Salmón",
     category: Category.GATOS,
     price: 1200,
-    image: "https://picsum.photos/seed/g4/400/400",
+    image: pate,
     description: "Alimento húmedo gourmet. Lata 85g.",
     featured: false,
   },
@@ -155,7 +160,7 @@ export const PRODUCTS: Product[] = [
     name: "Varita con Plumas",
     category: Category.GATOS,
     price: 2500,
-    image: "https://picsum.photos/seed/g5/400/400",
+    image: plumas,
     description:
       "Juguete interactivo clásico para estimular el instinto cazador.",
     featured: false,
