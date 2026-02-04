@@ -3,6 +3,8 @@ import alimento from "./assets/alimento.png";
 import correa from "./assets/correa.png";
 import cama from "./assets/cama.png";
 import hueso from "./assets/hueso.png";
+import snack from "./assets/snack.png";
+import perropeq from "./assets/perropeq.png";
 import pipeta from "./assets/pipeta.png";
 import collar from "./assets/collar.png";
 import spray from "./assets/spray.png";
@@ -85,7 +87,7 @@ export const PRODUCTS: Product[] = [
     name: "Snacks Dentales x 7",
     category: Category.PERROS,
     price: 3200,
-    image: "https://picsum.photos/seed/p5/400/400",
+    image: snack,
     description: "Barritas para el cuidado oral diario.",
     featured: false,
   },
@@ -94,7 +96,7 @@ export const PRODUCTS: Product[] = [
     name: "Alimento Cachorros Raza P.",
     category: Category.PERROS,
     price: 18000,
-    image: "https://picsum.photos/seed/p6/400/400",
+    image: perropeq,
     description: "Nutrición especial para el crecimiento.",
     variantLabel: "Kilos",
     variants: [
